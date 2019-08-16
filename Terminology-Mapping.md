@@ -19,3 +19,4 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 | Terminal/Command Line | 命令行 |
 | Method | 方法 |
 | General Form | 一般形式 |
+| Inline | 单行 |
