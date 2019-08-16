@@ -14,6 +14,7 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 | Sequence | 序列 |
 | Iterable | 可迭代物 |
 | Generator | 生成器 |
+| Generator Comprehension | 生成器理解 |
 | Assign | 赋值 |
 | Terminal/Command Line | 命令行 |
 | Method | 方法 |
