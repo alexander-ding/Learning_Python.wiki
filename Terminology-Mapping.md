@@ -1,0 +1,19 @@
+This page intends on providing a mapping between English terminologies and their Chinese translations for consistency's sake. This is especially important because, even though some terminologies have widely-accepted consensus translations, many (like the Python-specific ones) often do not (or I'm simply not aware of them, given my English-based CS education) and require me to generate sensible translations on the fly. A better translation can easily surface, and I'll have to go back and fix everything. Since I'm disorganized as all heck, it is **very important** to refer to this page when editing to standardize any inconsistency. 
+
+This list is by no means exhaustive. I'll be adding to it as needed.
+
+| English | 中文 |
+| ------- | ---- |
+| Integrated Development Environment | 集成开发环境 | 
+| Shell | 壳 |
+| Jupyter Notebook | Jupyter记事本 |
+| Interpreter | 直译器 |
+| Kernel | 核心 |
+| Collection | 集合 |
+| Set | 集 |
+| Sequence | 序列 |
+| Iterable | 可迭代物 |
+| Generator | 生成器 |
+| Assign | 赋值 |
+| Terminal/Command Line | 命令行 |
+| Method | 方法 |
