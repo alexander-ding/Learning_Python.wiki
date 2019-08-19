@@ -21,4 +21,5 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 | General Form | 一般形式 |
 | Inline | 单行 |
 | Constructor | 构造器 |
-| Construct | 构造|
+| Construct | 构造 |
+| Documentation | 说明文档 |
