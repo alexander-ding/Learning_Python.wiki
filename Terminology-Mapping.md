@@ -13,6 +13,7 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 | General Form | 一般形式 |
 | Generator | 生成器 |
 | Generator Comprehension | 生成器理解 |
+| Helper Function | 辅助函数 |
 | Inline | 单行 |
 | Integrated Development Environment | 集成开发环境 |
 | Interpreter | 直译器 | 
