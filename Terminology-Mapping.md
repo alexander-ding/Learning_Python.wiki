@@ -4,22 +4,23 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 
 | English | 中文 |
 | ------- | ---- |
-| Integrated Development Environment | 集成开发环境 | 
-| Shell | 壳 |
-| Jupyter Notebook | Jupyter记事本 |
-| Interpreter | 直译器 |
-| Kernel | 核心 |
+| Append | 附加 | 
+| Assign | 赋值 |
 | Collection | 集合 |
-| Set | 集 |
-| Sequence | 序列 |
-| Iterable | 可迭代物 |
+| Construct | 构造 |
+| Constructor | 构造器 |
+| Documentation | 说明文档 |
+| General Form | 一般形式 |
 | Generator | 生成器 |
 | Generator Comprehension | 生成器理解 |
-| Assign | 赋值 |
-| Terminal/Command Line | 命令行 |
-| Method | 方法 |
-| General Form | 一般形式 |
 | Inline | 单行 |
-| Constructor | 构造器 |
-| Construct | 构造 |
-| Documentation | 说明文档 |
+| Integrated Development Environment | 集成开发环境 |
+| Interpreter | 直译器 | 
+| Iterable | 可迭代物 |
+| Jupyter Notebook | Jupyter记事本 |
+| Kernel | 核心 |
+| Method | 方法 |
+| Sequence | 序列 |
+| Set | 集 |
+| Shell | 壳 |
+| Terminal/Command Line | 命令行 |
