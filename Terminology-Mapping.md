@@ -25,8 +25,11 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 | Library | 模组 |
 | Method | 方法 |
 | Module | 模组 |
+| Scalar | 标量 |
 | Sequence | 序列 |
 | Set | 集 |
 | Shell | 壳 |
 | Terminal/Command Line | 命令行 |
+| Transpose | 转置 |
+| Vector | 矢量 |
 | View | 视阈 |
