@@ -31,5 +31,6 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 | Shell | 壳 |
 | Terminal/Command Line | 命令行 |
 | Transpose | 转置 |
+| Traversal | 遍历 |
 | Vector | 矢量 |
 | View | 视阈 |
