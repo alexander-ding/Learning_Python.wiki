@@ -4,8 +4,10 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 
 | English | 中文 |
 | ------- | ---- |
+| Advanced Indexing | 进阶索引 | 
 | Append | 附加 | 
 | Assign | 赋值 |
+| Basic Indexing | 基础索引 | 
 | Collection | 集合 |
 | Construct | 构造 |
 | Constructor | 构造器 |
