@@ -22,8 +22,11 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 | Iterable | 可迭代物 |
 | Jupyter Notebook | Jupyter记事本 |
 | Kernel | 核心 |
+| Library | 模组 |
 | Method | 方法 |
+| Module | 模组 |
 | Sequence | 序列 |
 | Set | 集 |
 | Shell | 壳 |
 | Terminal/Command Line | 命令行 |
+| View | 视阈 |
