@@ -27,12 +27,15 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 | Map (function to array) | 映射 |
 | Method | 方法 |
 | Module | 模组 |
+| Operand | 操作数 |
 | Scalar | 标量 |
 | Sequence | 序列 |
 | Set | 集 |
 | Shell | 壳 |
+| Standard Deviation | 标准差 |
 | Terminal/Command Line | 命令行 |
 | Transpose | 转置 |
-| Traversal | 遍历 |
+| Traversal | 遍历 |　
+| Variance | 差值 |
 | Vector | 矢量 |
 | View | 视阈 |
