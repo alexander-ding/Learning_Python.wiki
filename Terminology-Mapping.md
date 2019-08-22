@@ -24,6 +24,7 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 | Jupyter Notebook | Jupyter记事本 |
 | Kernel | 核心 |
 | Library | 模组 |
+| Map (function to array) | 映射 |
 | Method | 方法 |
 | Module | 模组 |
 | Scalar | 标量 |
