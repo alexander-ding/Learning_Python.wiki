@@ -7,6 +7,7 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 | Advanced Indexing | 进阶索引 | 
 | Append | 附加 | 
 | Assign | 赋值 |
+| Attribute | 属性 |
 | Basic Indexing | 基础索引 | 
 | Collection | 集合 |
 | Construct | 构造 |
