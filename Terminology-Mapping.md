@@ -13,6 +13,7 @@ This list is by no means exhaustive. I'll be adding to it as needed.
 | Collection | 集合 |
 | Construct | 构造 |
 | Constructor | 构造器 |
+| Context Manager | 环境管理器 |
 | Decorator | 装饰器 |
 | Documentation | 说明文档 |
 | General Form | 一般形式 |
